@@ -1,0 +1,10 @@
+﻿Isolation check, 2026-12-22T16:26:27.191Z
+Ports: 4871
+This computer's network addresses: [REDACTED-IPV6], [REDACTED-IPV6], [REDACTED-LAN-IP]
+
+PASS  127.0.0.1:4871 answers (the lab is running)
+PASS  [[REDACTED-IPV6]]:4871 no answer on "Wi-Fi"
+PASS  [[REDACTED-IPV6]]:4871 no answer on "Wi-Fi"
+PASS  [REDACTED-LAN-IP]:4871 no answer on "Wi-Fi"
+
+All checks passed: the lab answers only on this computer.
