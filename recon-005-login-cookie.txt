@@ -1,0 +1,18 @@
+Command: curl.exe -si -X POST http://127.0.0.1:4871/login -H "Content-Type: application/x-www-form-urlencoded" -d "email=rohan.das@vidyanta.example&password=[LAB-PASSWORD]"
+Note: Cookie value redacted to first and last 4 characters per submission rules (raw value is Base64-encoded user email with no signature).
+
+=== LOGIN COOKIE ===
+HTTP/1.1 302 Found
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Set-Cookie: session=cm9o...E%3D; Path=/
+Location: /
+Vary: Accept
+Content-Type: text/plain; charset=utf-8
+Content-Length: 23
+Date: Wed, 23 Dec 2026 04:09:42 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+Found. Redirecting to /

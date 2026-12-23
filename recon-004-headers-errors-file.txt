@@ -1,0 +1,25 @@
+Command: curl.exe -sI http://127.0.0.1:4871/notices/999
+=== 404 ===
+HTTP/1.1 404 Not Found
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: text/html; charset=utf-8
+Content-Length: 696
+ETag: W/"2b8-7Zz5It/MEXY4jx0wcBxkBoPq1GA"
+Date: Wed, 23 Dec 2026 04:09:41 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+Command: curl.exe -sI "http://127.0.0.1:4871/files?name=timetable-dec.txt"
+=== FILE ===
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Content-Type: text/plain; charset=utf-8
+Content-Length: 504
+ETag: W/"1f8-i7dmpZg+AJGZfVxeoZGjLuGOXWM"
+Date: Wed, 23 Dec 2026 04:09:41 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
